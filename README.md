@@ -22,6 +22,10 @@ The dashboard helps users explore sales trends and identify important business i
 5. Top 5 Cities by Sales
 6. Sales by Food Type
 7. Interactive Filters
+## Dataset
+The Swiggy sales dataset is available in this repository.
+[Download Swiggy Sales Dataset](./Swiggy%20Sales%20Data.xlsx)
+**File Format:** Excel (.xlsx)
 ## Dashboard Preview
 ![Swiggy Sales Dashboard](./Sales%20Dashboard.png)
 ## Project Objectives

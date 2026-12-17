@@ -23,7 +23,7 @@ The dashboard helps users explore sales trends and identify important business i
 6. Sales by Food Type
 7. Interactive Filters
 ## Dashboard Preview
-![Swiggy Sales Dashboard](./Swiggy_Sales_Dashboard.png)
+![Swiggy Sales Dashboard](./Sales%20Dashboard.png)
 ## Project Objectives
 - Analyse overall sales performance.
 - Understand monthly and daily sales trends.
